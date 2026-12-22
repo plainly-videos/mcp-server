@@ -46,6 +46,13 @@ https://mcp.plainlyvideos.com/mcp
 
 **Claude:** [add Plainly Videos to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Plainly%20Videos&connectorUrl=https%3A%2F%2Fmcp.plainlyvideos.com%2Fmcp), click **Add**, then **Connect**, and sign in.
 
+**ChatGPT** (web, with a Business, Enterprise or Edu plan):
+
+1. Open [Plugins](https://chatgpt.com/plugins), click **+** and choose **Add custom MCP server**.
+2. Enter `Plainly Videos` as the name, paste `https://mcp.plainlyvideos.com/mcp` under **Connection** and choose **OAuth**.
+3. Confirm the warning, click **Create as a plugin** and sign in when asked.
+4. Install it, then type `@` in a new chat and pick **Plainly Videos**.
+
 **Claude Code:** run the command below, then run `/mcp` in Claude Code, select **plainly-videos** and choose **Authenticate**.
 
 ```bash
@@ -65,7 +72,7 @@ claude mcp add --transport http plainly-videos https://mcp.plainlyvideos.com/mcp
 }
 ```
 
-For ChatGPT and other tools, see [Other clients](#other-clients).
+For other tools, see [Other clients](#other-clients).
 
 ## Plainly Flows
 
@@ -102,6 +109,13 @@ https://mcp.eu.plainlyflows.com/mcp
 
 **Claude:** [add Plainly Flows to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Plainly%20Flows&connectorUrl=https%3A%2F%2Fmcp.eu.plainlyflows.com%2Fmcp), click **Add**, then **Connect**, and sign in.
 
+**ChatGPT** (web, with a Business, Enterprise or Edu plan):
+
+1. Open [Plugins](https://chatgpt.com/plugins), click **+** and choose **Add custom MCP server**.
+2. Enter `Plainly Flows` as the name, paste `https://mcp.eu.plainlyflows.com/mcp` under **Connection** and choose **OAuth**.
+3. Confirm the warning, click **Create as a plugin** and sign in when asked.
+4. Install it, then type `@` in a new chat and pick **Plainly Flows**.
+
 **Claude Code:** run the command below, then run `/mcp` in Claude Code, select **plainly-flows** and choose **Authenticate**.
 
 ```bash
@@ -121,18 +135,13 @@ claude mcp add --transport http plainly-flows https://mcp.eu.plainlyflows.com/mc
 }
 ```
 
-For ChatGPT and other tools, see [Other clients](#other-clients).
+For other tools, see [Other clients](#other-clients).
 
 ## Other clients
 
-**ChatGPT** (web, with a Business, Enterprise or Edu plan):
+Any other tool that supports remote MCP servers over HTTP with OAuth sign-in can connect too. Add the server URL as a remote (HTTP) MCP server and sign in when asked.
 
-1. Open [Plugins](https://chatgpt.com/plugins), click **+** and choose **Add custom MCP server**.
-2. Enter a name, paste the server URL under **Connection** and choose **OAuth**.
-3. Confirm the warning, click **Create as a plugin** and sign in when asked.
-4. Install it, then type `@` in a new chat and pick it.
-
-**Any other tool** that supports remote MCP servers over HTTP with OAuth sign-in: add the server URL as a remote (HTTP) MCP server and sign in when asked.
+## Team and Enterprise plans
 
 On Claude Team and Enterprise plans, an owner has to add the connector for the organization first. In a ChatGPT workspace, an admin or owner might need to add the server first.
 
