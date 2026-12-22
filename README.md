@@ -2,10 +2,10 @@
 
 Plainly has two official remote MCP servers. They let AI assistants such as Claude, ChatGPT, Copilot, or any other client that supports remote MCP servers work with Plainly on your behalf.
 
-| Server | Use it to | Website |
-| --- | --- | --- |
-| [Plainly Videos](#plainly-videos) | Browse your After Effects projects and templates, and render videos from them | [mcp.plainlyvideos.com](https://mcp.plainlyvideos.com) |
-| [Plainly Flows](#plainly-flows) | Run your organization's automated creative workflows and get their deliverables | [mcp.eu.plainlyflows.com](https://mcp.eu.plainlyflows.com) |
+| Server | Use it to |
+| --- | --- |
+| [Plainly Videos](#plainly-videos) | Browse your After Effects projects and templates, and render videos from them |
+| [Plainly Flows](#plainly-flows) | Run your organization's automated creative workflows and get their deliverables |
 
 There is nothing to install and no API key to manage. Add the server to your AI tool and sign in with your account.
 
